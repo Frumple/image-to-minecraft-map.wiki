@@ -28,7 +28,7 @@ This step processes and resizes the source image to within the 128 by 128 pixel 
 
 | Resize to...    | Description | If the width and height are unequal: |
 | --------------- | ----------- | ------------------------------------ |
-| **Fit**         | Resizes the image to fit within the map size while retaining the image's aspect ratio. | There will be excess transparent space on the top/bottom or sides of the image that will be filled in by the color set in the **Background** setting.
+| **Fit**         | Resizes the image to fit within the map size while retaining the image's aspect ratio. | There will be excess space on the top/bottom or sides of the image that will be filled in by the color set in the **Background** setting.
 | **Fill (Crop)** | Resizes the image to fill the entirety of the map size while retaining the image's aspect ratio. | The top/bottom or sides of the image will be cropped out.
 | **Stretch**     | Resizes the image to stretch across the entirety of the map size without retaining the image's aspect ratio. | The smaller dimension is stretched until it is equal to the larger dimension.
 
@@ -65,22 +65,22 @@ For every pixel in the image, we need to find the map color nearest to the pixel
 - Algorithms using the sRGB color space are faster, but sRGB is not [perceptually uniform][perceptually-uniform]. This means that while a map color may be considered the "nearest" mathematically using numerical RGB values, it may not appear to be the "nearest" when perceived by the human eye.
 - [DeltaE algorithms][deltae-tutorial] attempt to address this by comparing the colors in the [CIELAB color space][cielab], which has better (though not perfect) perceptual uniformity. These algorithms are slower, but are more likely to produce perceivably accurate results.
 
-| Color Difference Algorithm | Color Space | Speed    | Accuracy | Description |
-| -------------------------- | ----------- | -------- | -------- | ----------- |
-| [CompuPhase][compuphase]   | sRGB        | Fastest  | Good     | A "low-cost approximation" algorithm that produces reasonable results. Should be good enough for most images. |
-| [Euclidean][euclidean]     | sRGB        | Fast     | Poor     | Most likely to choose "incorrect" nearest colors due to sRGB not being perceptually uniform. |
-| [DeltaE 1976][deltae-1976] | CIELAB      | Moderate | Good     | Equivalent to the Euclidean algorithm, but in the CIELAB color space. |
-| [CMC 1984][cmc-1984]       | CIELAB      | Slow     | Depends  | A unique algorithm made by the Color Measurement Committee of the Society of Dyes and Colourists. Intended for use with textiles. |
-| [DeltaE 2000][deltae-2000] | CIELAB      | Slowest  | Best     | The most complicated but most accurate DeltaE algorithm. |
+| Color Difference Algorithm     | Color Space | Speed    | Accuracy | Description |
+| ------------------------------ | ----------- | -------- | -------- | ----------- |
+| **[CompuPhase][compuphase]**   | sRGB        | Fastest  | Good     | A "low-cost approximation" algorithm that produces reasonable results. Should be good enough for most images. |
+| **[Euclidean][euclidean]**     | sRGB        | Fast     | Poor     | Most likely to choose "incorrect" nearest colors due to sRGB not being perceptually uniform. |
+| **[DeltaE 1976][deltae-1976]** | CIELAB      | Moderate | Good     | Equivalent to the Euclidean algorithm, but in the CIELAB color space. |
+| **[CMC 1984][cmc-1984]**       | CIELAB      | Slow     | Depends  | A unique algorithm made by the Color Measurement Committee of the Society of Dyes and Colourists. Intended for use with textiles. |
+| **[DeltaE 2000][deltae-2000]** | CIELAB      | Slowest  | Best     | The most complicated but most accurate DeltaE algorithm. |
 
 ## **Dithering**
 
 Dithering adds a form of noise that helps eliminate color banding and makes images appear smoother overall.
 
-| Dithering Algorithm                | Description |
-| ---------------------------------- | ----------- |
-| None                               | No dithering applied. Best for images with flat, solid colors. |
-| [Floyd-Steinberg][floyd-steinberg] | One of the first and most popular image dithering algorithms. Best for most other images. |
+| Dithering Algorithm                    | Description |
+| -------------------------------------- | ----------- |
+| **None**                               | No dithering applied. Best for images with flat, solid colors. |
+| **[Floyd-Steinberg][floyd-steinberg]** | One of the first and most popular image dithering algorithms. Best for most other images. |
 
 ## **Transparency Threshold**
 
