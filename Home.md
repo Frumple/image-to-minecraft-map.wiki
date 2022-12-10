@@ -1,3 +1,7 @@
+# Links
+
+- **[Settings][settings]** - Detailed explanation of all settings and options.
+
 # Quick Start
 
 1. On your Minecraft singleplayer world or multiplayer server, create a new map in-game by holding an **"Empty Map"** item and right-clicking.
