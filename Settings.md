@@ -92,7 +92,7 @@ Any image pixels that have a transparency (alpha) value less than this threshold
 
 If checked, the map file will be automatically downloaded after processing is complete.
 
-***
+# Footnotes
 
 ##### [1]: 
 Image posted by ThePuzzlemaker at https://minecraft.fandom.com/wiki/Map_item_format?file=Map_colors.png, available under the [Creative Commons BY-NC-SA 3.0 license][cc-by-nc-sa-3].
