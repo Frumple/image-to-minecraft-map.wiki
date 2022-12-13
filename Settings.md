@@ -11,7 +11,7 @@
 
 \* *Excluding transparent colors*
 
-Map items in Minecraft only support a limited palette of map colors, with more colors being added in recent versions. This palette is constructed from a number of base colors. Each base color is associated with 4 map colors, with each map color being a certain darker shade of the base color. For more details, see this article on the [map file format][map-file-format].
+Map items in Minecraft only support a limited palette of map colors, with more colors being added in recent versions. This palette is constructed from a number of base colors. Each base color is associated with 4 map colors, with each map color being a certain shade of the base color. For more details, see this article on the [map file format][map-file-format].
 
 <div align="center">
   <img src="https://github.com/Frumple/image-to-minecraft-map/blob/main/images/wiki/map-colors.webp" />
