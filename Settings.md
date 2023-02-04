@@ -18,19 +18,19 @@ Map items in Minecraft only support a limited palette of map colors, with more c
   <div><em>All 244 map colors currently supported in Minecraft, excluding the transparent colors.</em><sup><a href="#1">[1]</a></sup></div>
 </div>
 
-In general, you should select the Minecraft version setting that matches the version that you would like to upload the map file to. Selecting an older or newer version than the one you are targetting is not guaranteed to work due to unsupported colors, or changes to the map file format between versions.
+In general, you should select the Minecraft version setting that matches the version that you would like to upload the map file to. Selecting an older or newer version than the one you are targeting is not guaranteed to work due to unsupported colors, or changes to the map file format between versions.
 
 # Step 1: Preprocess
 
-This step processes and resizes the source image to within the 128 by 128 pixel dimensions of a Minecraft map item.
+This step processes and resizes the source image into the dimensions of Minecraft map items (128 by 128 pixels each).
 
 ## **Resize to...**
 
 | Resize to...    | Description | If the width and height are unequal: |
 | --------------- | ----------- | ------------------------------------ |
-| **Fit**         | Resizes the image to fit within the map size while retaining the image's aspect ratio. | There will be excess space on the top/bottom or sides of the image that will be filled in by the color set in the **Background** setting.
-| **Fill (Crop)** | Resizes the image to fill the entirety of the map size while retaining the image's aspect ratio. | The top/bottom or sides of the image will be cropped out.
-| **Stretch**     | Resizes the image to stretch across the entirety of the map size without retaining the image's aspect ratio. | The smaller dimension is stretched until it is equal to the larger dimension.
+| **Fit**         | Resizes the image to fit within the map item dimensions while retaining the image's aspect ratio. | There will be excess space on the top/bottom or sides of the image that will be filled in by the color set in the **Background** setting.
+| **Fill (Crop)** | Resizes the image to fill the entirety of the map item dimensions while retaining the image's aspect ratio. | The top/bottom or sides of the image will be cropped out.
+| **Stretch**     | Resizes the image to stretch across the entirety of the map item dimensions without retaining the image's aspect ratio. | The smaller dimension is stretched until it is equal to the larger dimension.
 
 ## **Resize Quality**
 
@@ -90,7 +90,13 @@ Any image pixels that have a transparency (alpha) value less than this threshold
 
 ## **Automatic Download**
 
-If checked, the map file will be automatically downloaded after processing is complete.
+If enabled, the map .dat files or .zip file will be automatically downloaded after processing is complete.
+
+| Automatic Download |
+| ------------------ |
+| **Off**            |
+| **.dat files**     |
+| **.zip file**      |
 
 # Footnotes
 
