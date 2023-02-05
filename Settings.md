@@ -34,8 +34,8 @@ This step processes and resizes the source image into the dimensions of Minecraf
 
 ## **Resize to...**
 
-| Fit | Fill (Crop) | Stretch |
-| --- | ----------- | ------- |
+| Fit<sup><a href="#2">[2]</a></sup> | Fill (Crop) | Stretch |
+| ---------------------------------- | ----------- | ------- |
 | ![resize-to-fit](https://user-images.githubusercontent.com/68396/216799365-6ecd4dfc-7bed-4366-b7ef-d97d56087af4.png) | ![resize-to-fill](https://user-images.githubusercontent.com/68396/216799371-3b97915b-a88c-4e81-a343-ee1326628575.png) | ![resize-to-stretch](https://user-images.githubusercontent.com/68396/216799372-dc21ab20-db85-48fd-93cc-d47b08f22c57.png) |
 
 | Resize to...    | Description | If the width and height are unequal: |
@@ -44,10 +44,15 @@ This step processes and resizes the source image into the dimensions of Minecraf
 | **Fill (Crop)** | Resizes the image to fill the entirety of the map item dimensions while retaining the image's aspect ratio. | The top/bottom or sides of the image will be cropped out.
 | **Stretch**     | Resizes the image to stretch across the entirety of the map item dimensions without retaining the image's aspect ratio. | The smaller dimension is stretched until it is equal to the larger dimension.
 
-
 ## **Resize Quality**
 
 Sets the amount of image smoothing when resizing the source image.
+
+| None (Pixelated)* | High |
+| ----------------- | ---- | 
+| ![resize-quality-none](https://user-images.githubusercontent.com/68396/216801597-b1c29dc2-d927-4117-9c89-4aafa40a170e.png) | ![resize-to-fill](https://user-images.githubusercontent.com/68396/216799371-3b97915b-a88c-4e81-a343-ee1326628575.png) |
+
+\* *Note the jagged diagonal edges and unaliased text.*
 
 | Resize Quality       | Description |
 | -------------------- | ----------- |
@@ -60,11 +65,9 @@ Sets the amount of image smoothing when resizing the source image.
 
 Sets the background color of the intermediate image.
 
-| Background      |
-| --------------- |
-| **Transparent** |
-| **Black**       |
-| **White**       |
+| Transparent | Black | White |
+| ----------- | ----- | ----- |
+![resize-to-fit](https://user-images.githubusercontent.com/68396/216799365-6ecd4dfc-7bed-4366-b7ef-d97d56087af4.png) | ![background-black](https://user-images.githubusercontent.com/68396/216801721-63496324-deb9-4d80-926f-a405761a4159.png) | ![background-white](https://user-images.githubusercontent.com/68396/216801722-145f441e-3687-4d91-a164-ee4451bcad73.png) |
 
 # Step 2: Reduce Colors
 
@@ -89,6 +92,8 @@ For every pixel in the image, we need to find the map color nearest to the pixel
 | [CMC 1984][cmc-1984] | [DeltaE 2000][deltae-2000] |
 | -------------------- | -------------------------- |
 | ![color-diff-cmc-1984](https://user-images.githubusercontent.com/68396/216800910-865be221-3ffc-4fb6-90ae-703f50653acc.png) | ![color-diff-deltae-2000](https://user-images.githubusercontent.com/68396/216800586-db49a2fc-a945-4a60-bd94-c7e94bdf5c34.png) |
+
+*Note: These example images have Dithering set to "None".*
 
 | Color Difference Algorithm     | Color Space | Speed    | Accuracy | Description |
 | ------------------------------ | ----------- | -------- | -------- | ----------- |
@@ -127,13 +132,16 @@ If enabled, the map .dat files or .zip file will be automatically downloaded aft
 | **.dat files**     |
 | **.zip file**      |
 
-# Footnotes
+# Credits
 
 ##### [1]: 
 Image by ThePuzzlemaker at https://minecraft.fandom.com/wiki/Map_item_format?file=Map_colors.png, available under the [Creative Commons BY-NC-SA 3.0 License][cc-by-nc-sa-3].
 
+##### [2]:
+"Bear Crossing Road Sign" by Arthur Chapman at https://www.flickr.com/photos/32005048@N06/5068004280, available under the [Creative Commons BY-NC-SA 2.0 License][cc-by-nc-sa-2].
+
 ##### [3]:
-"Big Blue Sky" by Cindy Cornett Siegle at https://www.flickr.com/photos/57038667@N00/409162476, available under the [Creative Commons BY-NC-A 2.0 License][cc-by-nc-sa-2].
+"Big Blue Sky" by Cindy Cornett Siegle at https://www.flickr.com/photos/57038667@N00/409162476, available under the [Creative Commons BY-NC-SA 2.0 License][cc-by-nc-sa-2].
 
 [cc-by-nc-sa-2]: https://creativecommons.org/licenses/by-nc-sa/2.0/
 [cc-by-nc-sa-3]: https://creativecommons.org/licenses/by-nc-sa/3.0/
