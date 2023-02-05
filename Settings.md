@@ -20,6 +20,14 @@ Map items in Minecraft only support a limited palette of map colors, with more c
 
 In general, you should select the Minecraft version setting that matches the version that you would like to upload the map file to. Selecting an older or newer version than the one you are targeting is not guaranteed to work due to unsupported colors, or changes to the map file format between versions.
 
+## **Number of Maps**
+
+Sets the number of horizontal and vertical maps to create from your image. 
+
+- Set to **1 x 1** for a single map.
+- A maximum of a 10 x 10 grid can be created. 
+- Note that processing will take longer with more maps.
+
 # Step 1: Preprocess
 
 This step processes and resizes the source image into the dimensions of Minecraft map items (128 by 128 pixels each).
