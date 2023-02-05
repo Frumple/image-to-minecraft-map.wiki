@@ -14,7 +14,7 @@
 Map items in Minecraft only support a limited palette of map colors, with more colors being added in recent versions. This palette is constructed from a number of base colors. Each base color is associated with 4 map colors, with each map color being a certain shade of the base color. For more details, see this article on the [map file format][map-file-format].
 
 <div align="center">
-  <img src="https://github.com/Frumple/image-to-minecraft-map/blob/main/images/wiki/map-colors.webp" />
+  <img src="https://user-images.githubusercontent.com/68396/216801132-654610de-f228-45c1-84c8-09e70ab87060.png" />
   <div><em>All 244 map colors currently supported in Minecraft, excluding the transparent colors.</em><sup><a href="#1">[1]</a></sup></div>
 </div>
 
@@ -34,11 +34,16 @@ This step processes and resizes the source image into the dimensions of Minecraf
 
 ## **Resize to...**
 
+| Fit | Fill (Crop) | Stretch |
+| --- | ----------- | ------- |
+| ![resize-to-fit](https://user-images.githubusercontent.com/68396/216799365-6ecd4dfc-7bed-4366-b7ef-d97d56087af4.png) | ![resize-to-fill](https://user-images.githubusercontent.com/68396/216799371-3b97915b-a88c-4e81-a343-ee1326628575.png) | ![resize-to-stretch](https://user-images.githubusercontent.com/68396/216799372-dc21ab20-db85-48fd-93cc-d47b08f22c57.png) |
+
 | Resize to...    | Description | If the width and height are unequal: |
 | --------------- | ----------- | ------------------------------------ |
 | **Fit**         | Resizes the image to fit within the map item dimensions while retaining the image's aspect ratio. | There will be excess space on the top/bottom or sides of the image that will be filled in by the color set in the **Background** setting.
 | **Fill (Crop)** | Resizes the image to fill the entirety of the map item dimensions while retaining the image's aspect ratio. | The top/bottom or sides of the image will be cropped out.
 | **Stretch**     | Resizes the image to stretch across the entirety of the map item dimensions without retaining the image's aspect ratio. | The smaller dimension is stretched until it is equal to the larger dimension.
+
 
 ## **Resize Quality**
 
@@ -73,6 +78,18 @@ For every pixel in the image, we need to find the map color nearest to the pixel
 - Algorithms using the sRGB color space are faster, but sRGB is not [perceptually uniform][perceptually-uniform]. This means that while a map color may be considered the "nearest" mathematically using numerical RGB values, it may not appear to be the "nearest" when perceived by the human eye.
 - [DeltaE algorithms][deltae-tutorial] attempt to address this by comparing the colors in the [CIELAB color space][cielab], which has better (though not perfect) perceptual uniformity. These algorithms are slower, but are more likely to produce perceivably accurate results.
 
+| Example Image<sup><a href="#3">[3]</a></sup> | [CompuPhase][compuphase] | 
+| -------------------------------------------- | ------------------------ | 
+![big-blue-sky-source](https://user-images.githubusercontent.com/68396/216800884-4523f6c3-1d16-45b3-8080-cd0b5971c9d6.png) | ![color-diff-compuphase](https://user-images.githubusercontent.com/68396/216800572-a747466d-7bf7-4048-92d5-6ff5baa382e1.png) |
+
+| [Euclidean][euclidean] | [DeltaE 1976][deltae-1976] |
+| ---------------------- |  ------------------------- |
+| ![color-diff-euclidean](https://user-images.githubusercontent.com/68396/216800576-3a4f2ebc-8bd3-4ae1-92f6-7c0faa27de48.png) | ![color-diff-deltae-1976](https://user-images.githubusercontent.com/68396/216800583-066dc1e3-e03c-42d3-a6fb-5488a6921772.png) |
+
+| [CMC 1984][cmc-1984] | [DeltaE 2000][deltae-2000] |
+| -------------------- | -------------------------- |
+| ![color-diff-cmc-1984](https://user-images.githubusercontent.com/68396/216800910-865be221-3ffc-4fb6-90ae-703f50653acc.png) | ![color-diff-deltae-2000](https://user-images.githubusercontent.com/68396/216800586-db49a2fc-a945-4a60-bd94-c7e94bdf5c34.png) |
+
 | Color Difference Algorithm     | Color Space | Speed    | Accuracy | Description |
 | ------------------------------ | ----------- | -------- | -------- | ----------- |
 | **[CompuPhase][compuphase]**   | sRGB        | Fastest  | Good     | A "low-cost approximation" algorithm that produces reasonable results. Should be good enough for most images. |
@@ -84,6 +101,10 @@ For every pixel in the image, we need to find the map color nearest to the pixel
 ## **Dithering**
 
 Dithering adds a form of noise that helps eliminate color banding and makes images appear smoother overall.
+
+| None | [Floyd-Steinberg][floyd-steinberg] | 
+| ---- | ---------------------------------- | 
+| ![color-diff-compuphase](https://user-images.githubusercontent.com/68396/216800572-a747466d-7bf7-4048-92d5-6ff5baa382e1.png) | ![dithering-floyd-steinberg](https://user-images.githubusercontent.com/68396/216801053-61698fa8-679f-4548-ade9-bea3d7356175.png) |
 
 | Dithering Algorithm                    | Description |
 | -------------------------------------- | ----------- |
@@ -109,8 +130,12 @@ If enabled, the map .dat files or .zip file will be automatically downloaded aft
 # Footnotes
 
 ##### [1]: 
-Image posted by ThePuzzlemaker at https://minecraft.fandom.com/wiki/Map_item_format?file=Map_colors.png, available under the [Creative Commons BY-NC-SA 3.0 license][cc-by-nc-sa-3].
+Image by ThePuzzlemaker at https://minecraft.fandom.com/wiki/Map_item_format?file=Map_colors.png, available under the [Creative Commons BY-NC-SA 3.0 License][cc-by-nc-sa-3].
 
+##### [3]:
+"Big Blue Sky" by Cindy Cornett Siegle at https://www.flickr.com/photos/57038667@N00/409162476, available under the [Creative Commons BY-NC-A 2.0 License][cc-by-nc-sa-2].
+
+[cc-by-nc-sa-2]: https://creativecommons.org/licenses/by-nc-sa/2.0/
 [cc-by-nc-sa-3]: https://creativecommons.org/licenses/by-nc-sa/3.0/
 [cielab]: https://en.wikipedia.org/wiki/CIELAB_color_space
 [cmc-1984]: https://en.wikipedia.org/wiki/Color_difference#CMC_l:c_(1984)
