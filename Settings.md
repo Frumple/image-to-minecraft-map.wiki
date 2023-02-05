@@ -136,13 +136,13 @@ If enabled, the map .dat files or .zip file will be automatically downloaded aft
 
 # Credits
 
-##### [1]: 
+## [1]: 
 Image by ThePuzzlemaker at https://minecraft.fandom.com/wiki/Map_item_format?file=Map_colors.png, available under the [Creative Commons BY-NC-SA 3.0 License][cc-by-nc-sa-3].
 
-##### [2]:
+## [2]:
 "Bear Crossing Road Sign" by Arthur Chapman at https://www.flickr.com/photos/32005048@N06/5068004280, available under the [Creative Commons BY-NC-SA 2.0 License][cc-by-nc-sa-2].
 
-##### [3]:
+## [3]:
 "Big Blue Sky" by Cindy Cornett Siegle at https://www.flickr.com/photos/57038667@N00/409162476, available under the [Creative Commons BY-NC-SA 2.0 License][cc-by-nc-sa-2].
 
 [cc-by-nc-sa-2]: https://creativecommons.org/licenses/by-nc-sa/2.0/
