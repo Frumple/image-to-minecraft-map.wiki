@@ -13,10 +13,12 @@
 
 Map items in Minecraft only support a limited palette of map colors, with more colors being added in recent versions. This palette is constructed from a number of base colors. Each base color is associated with 4 map colors, with each map color being a certain shade of the base color. For more details, see this article on the [map file format][map-file-format].
 
+<br />
 <div align="center">
   <img src="https://user-images.githubusercontent.com/68396/216801132-654610de-f228-45c1-84c8-09e70ab87060.png" />
   <div><em>All 244 map colors currently supported in Minecraft, excluding the transparent colors.</em><sup><a href="#1">[1]</a></sup></div>
 </div>
+<br />
 
 In general, you should select the Minecraft version setting that matches the version that you would like to upload the map file to. Selecting an older or newer version than the one you are targeting is not guaranteed to work due to unsupported colors, or changes to the map file format between versions.
 
