@@ -126,11 +126,11 @@ Any image pixels that have a transparency (alpha) value less than this threshold
 
 If enabled, the map .dat files or .zip file will be automatically downloaded after processing is complete.
 
-| Automatic Download |
-| ------------------ |
-| **Off**            |
-| **.dat files**     |
-| **.zip file**      |
+| Automatic Download | Description |
+| ------------------ | ----------- |
+| **Off**            | No automatic download. |
+| **.dat files**     | Download the map .dat files automatically. For multiple files, you may be prompted by your browser to allow the download. |
+| **.zip file**      | Download the .zip file automatically. |
 
 # Credits
 
