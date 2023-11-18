@@ -2,12 +2,12 @@
 
 ## **Minecraft Version**
 
-| Minecraft Version      | Minimum Snapshot | Base Colors* | Map Colors* |
-| ---------------------- | -----------------| ------------ | ----------- |
-| **Java 1.8.1 to 1.11** | 1.8.1-pre1       | 35           | 140         |
-| **Java 1.12 to 1.15**  | 17w17a           | 51           | 204         |
-| **Java 1.16**          | 1.16-pre6        | 58           | 232         |
-| **Java 1.17 to 1.19**  | 21w16a           | 61           | 244         |
+| Minecraft Version        | Minimum Snapshot | Base Colors* | Map Colors* |
+| ------------------------ | -----------------| ------------ | ----------- |
+| **Java 1.8.1 to 1.11.2** | 1.8.1-pre1       | 35           | 140         |
+| **Java 1.12 to 1.15.2**  | 17w17a           | 51           | 204         |
+| **Java 1.16 to 1.16.5**  | 1.16-pre6        | 58           | 232         |
+| **Java 1.17 or newer**   | 21w16a           | 61           | 244         |
 
 \* *Excluding transparent colors*
 
