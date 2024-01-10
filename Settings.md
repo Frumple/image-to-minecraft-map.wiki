@@ -50,6 +50,8 @@ This step processes and resizes the source image into the dimensions of Minecraf
 
 Sets the amount of image smoothing when resizing the source image.
 
+**Note: This setting only works on Chrome or Edge. It has no effect on Firefox or Safari.**
+
 | None (Pixelated)* | High |
 | ----------------- | ---- | 
 | ![resize-quality-none](https://user-images.githubusercontent.com/68396/216801597-b1c29dc2-d927-4117-9c89-4aafa40a170e.png) | ![resize-to-fill](https://user-images.githubusercontent.com/68396/216799371-3b97915b-a88c-4e81-a343-ee1326628575.png) |
@@ -116,7 +118,7 @@ Dithering adds a form of noise that helps eliminate color banding and makes imag
 | Dithering Algorithm                    | Description |
 | -------------------------------------- | ----------- |
 | **None**                               | No dithering applied. Best for images with flat, solid colors. |
-| **[Floyd-Steinberg][floyd-steinberg]** | One of the first and most popular image dithering algorithms. Best for most other images. |
+| **[Floyd-Steinberg][floyd-steinberg]** | One of the first and most popular image dithering algorithms. Best for photographs. |
 
 ## **Transparency Threshold**
 
